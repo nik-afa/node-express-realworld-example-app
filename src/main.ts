@@ -19,7 +19,7 @@ app.use(routes);
 app.use(express.static(__dirname + '/assets'));
 
 app.get('/', (req: express.Request, res: express.Response) => {
-  res.json({ status: 'version two' });
+  res.json({ status: 'version three' });
 });
 
 /* eslint-disable */

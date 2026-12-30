@@ -1,0 +1,1 @@
+ALTER TABLE "NoSuchTable" ADD COLUMN "x" TEXT;
